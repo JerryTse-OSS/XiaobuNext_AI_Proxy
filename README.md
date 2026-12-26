@@ -97,7 +97,6 @@ The same as Claude
 | `omarket-mobile-qwen3.8-max` | Qwen main model |
 | `omarket-mobile-qwen3.8-flash` | Qwen lightweight |
 | `omarket-mobile-qwen3.7-max` / `qwen3.7-plus` / `qwen3.6-plus` | Qwen older tiers |
-| `omarket-mobile-qwen3.8-max-resp` | Responses model — required by `/v1/responses` (Codex) |
 | `omarket-mobile-deepseek-v4.1-flash-1017` | DeepSeek (default for chat) |
 | `omarket-mobile-minimax-m3` | MiniMax |
 | `omarket-mobile-kimi-k2.6-ali` | Kimi |
@@ -153,17 +152,8 @@ curl -N http://127.0.0.1:8088/v1/chat/completions \
 | `XIAOBU_ACCOUNT_TOKEN` | — | Upstream account token |
 | `XIAOBU_DUID` | — | Upstream device ID |
 | `XIAOBU_ACCOUNT_DEVICE_ID` | — | Upstream account-device ID |
-| `XIAOBU_DEVICE_MODEL` | _(empty)_ | Device model sent as `extra.deviceModel`; set it to the captured value (e.g. `PJX110`) |
-| `XIAOBU_CLIENT_PACKAGE` | `com.oplus.claw` | Client package header |
-| `XIAOBU_BASE_URL` | `https://bot-adaptor-cn.heytapmobi.com` | Upstream gateway |
-| `XIAOBU_DEFAULT_MODEL` | `omarket-mobile-deepseek-v4.1-flash-1017` | Default model for chat / Anthropic |
-| `XIAOBU_RESPONSES_MODEL` | `omarket-mobile-qwen3.8-max-resp` | Default model for `/v1/responses` |
-| `XIAOBU_MODEL_MAP` | `{}` | Extra `alias → model ID` JSON mapping |
-| `XIAOBU_RESPONSES_STRIP` | `store,include,prompt_cache_key,client_metadata,safety_identifier,service_tier,metadata` | Fields stripped from Responses requests |
-| `XIAOBU_ANTHROPIC_THINKING` | `0` | `1` maps upstream reasoning deltas to Anthropic `thinking` blocks |
-| `XIAOBU_ALLOW_ANY_BEARER` | `0` | `1` lets any Bearer value override the account token (not recommended) |
-| `HOST` | `127.0.0.1` | Listen host |
-| `PORT` | `8088` | Listen port |
+| `XIAOBU_DEVICE_MODEL` | — | Device model sent as `extra.deviceModel`; set it to the captured value (e.g. `PJX110`) |
+| `XIAOBU_DEFAULT_MODEL` | `omarket-mobile-deepseek-v4.1-flash-1017` | Default model for chat |
 
 ---
 
