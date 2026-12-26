@@ -1,0 +1,12 @@
+# secrets & local config
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+
+# packages / logs
+*.zip
+*.log
